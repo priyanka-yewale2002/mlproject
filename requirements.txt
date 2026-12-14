@@ -1,4 +1,5 @@
-panda
+pandas
 numpy
 seaborn
+matplotlib
 -e .
